@@ -1,8 +1,10 @@
 # 🤖 Tmux Multi-Agent Communication Demo
 
-Agent同士がやり取りするtmux環境のデモシステム
+> **Hierarchical multi-agent orchestration for Claude Code over `tmux` (`PRESIDENT → BOSS → Workers`).**  
+> Built in **June 2025** — prior to official Claude Code subagents / agent teams — to demonstrate autonomous task delegation, parallel worker execution, and bottom-up completion reporting across terminal panes.  
+> **📖 Full English Documentation:** **[README-en.md](README-en.md)**
 
-**📖 Read this in other languages:** [English](README-en.md)
+Agent同士がやり取りするtmux環境のデモシステム
 
 ## 🎯 デモ概要
 
